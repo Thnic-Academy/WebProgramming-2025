@@ -1,0 +1,13 @@
+[
+	{
+		"name": "fake admin",
+		"host": "classroom.thnic.or.th",
+		"port": 21,
+		"type": "ftp",
+		"username": "std07",
+		"password": "std07",
+		"path": "/std07",
+		"autosave": true,
+		"confirm": false
+	}
+]

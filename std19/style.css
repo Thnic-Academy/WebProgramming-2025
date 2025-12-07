@@ -1,0 +1,23 @@
+form {
+    width: 90%;
+    margin: 20px auto;
+    border: 1px solid #000;
+    border-radius: 20px;
+    overflow: hidden;
+}
+.header {
+    background: #5353ff;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+    padding: 65px 0px;
+}
+.header hl{
+    margin: 0;
+}
+.formframe hl{
+    padding: 35px;
+}
+.subHeader{
+    border-bottom: 2px solid cornflowerblue;
+}

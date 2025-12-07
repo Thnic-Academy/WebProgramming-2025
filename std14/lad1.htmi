@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+</body>
+    <h1>snoopy</h1>
+    <img src="cat2.png" alt="แมว">
+    <p>BANK</p>
+ <h1>ข้อมูลติดต่อ</h1>
+ <ol>
+    <li>โทรศัพท์:0824657734</li>
+    <li>อีเมล:asbank792@gmail.com</li>
+    <li>lnstagram:ssnaovbank_</li>
+</ol>
+ <h1>สิ่งที่ฉันชอบ</h1>
+<ul>
+    <li>วิชาที่ชอบ:คอมพิวเตอร์</li>
+    <li>งานอดิเรก:เล่นบาสเกตบอล</li>
+    <li>อาหารโปรด:ข้าวซอย</li>
+</ul>
+<h1>ตารางเวลาเรียน (Weekly Schedule)</h1>
+<table border="1">
+ <ul>
+    <thead>
+        <tr>
+            <th>วัน</th>
+            <th>วิชา</th>
+        </tr>
+    </thead>
+    <thead>
+         <tr>
+             <td>วันจันทร์</td>
+             <td>ภาษาไทย</td>
+         </tr>
+         <tr>
+             <td>วันอันคาร</td>
+             <td>คอมพิวเตอร์</td>
+         </tr>
+         <tr>
+             <td>วันพุธ</td>
+             <tr>พละ</tr>
+         </tr>
+    </thead>
+</ul>
+<body>
+<html>
+ 

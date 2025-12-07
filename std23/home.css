@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Charm:wght@400;700&display=swap');
+
+*{  
+     font-family: "Charm", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body{
+    margin-left: 70px;
+    margin-right: 70px;
+}
+.container{
+    background-color: rgb(255, 255, 255);
+    border-radius: 20px;
+}
+.container > h1 {
+    text-align: center;
+
+}
+.box1{
+    text-align: center;
+    background-color: rgb(255, 0, 0);
+    border-radius: 20px;
+    height: 80px;
+    border: #000000 solid 2px;
+}
+
+.box2{
+    text-align: center;
+}
+
+.box3{
+    text-align: center;
+    background-color: rgb(255, 0, 0);
+    border-radius: 20px;
+    height: 80px;
+    border: #000000 solid 2px;
+}
+.button-container {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+
+}
+.button-container button {
+    all: unset;
+    background: rgb(255, 255, 255);
+    border-radius: 8px;
+    padding: 8px 24px;
+    color: #000000;
+    cursor: pointer;
+}
+.guideline {
+    margin: 24px 0;
+    padding: 24px;
+    border-radius: 16px;
+    background: blue;
+    text-align: center;
+    color: #000000;
+    border: #000000 solid 2px;
+}
+.guideline .head {
+    color: rgb(0, 0, 0);
+    font-size: 24px;
+
+}
+.grid-container {
+    border-radius: 20px;
+    display: grid;
+    grid-template-columns: repeat(30, 1fr);
+    padding: 8px;
+    background: #ece3e3b1;
+    border: 1px solid rgb(255, 255, 255);
+    column-gap: 4px;
+    row-gap: 8px;
+    overflow: auto;
+    margin-top: 20px;   
+}
+.grid-container button {
+    width: 100%;
+    aspect-ratio: 1/1;
+    cursor: pointer;
+    background: rgb(208, 207, 207);
+    border-radius: 5px;
+
+}

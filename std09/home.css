@@ -1,0 +1,76 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  /* background-color: rgb(180, 145, 145); */
+}
+
+.container > h1 {
+  text-align: center;
+}
+.button-container {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+}
+
+a {
+  text-decoration: none;
+}
+.button-container button {
+  all: unset;
+  background: rgb(18, 164, 255);
+  border-radius: 8px;
+  padding: 8px 24px;
+  color: #fff;
+  cursor: pointer;
+  transition: padding 1s;
+}
+
+.button-container button:hover {
+  padding: 16px 50px;
+}
+
+.button-container button:active {
+  background-color: rgb(19, 137, 210);
+}
+.guideline {
+  margin: 24px 0;
+  padding: 24px;
+  border-radius: 16px;
+  background: rgb(92, 191, 253);
+  text-align: center;
+}
+.guideline .head {
+  color: rgb(0, 113, 211);
+  font-size: 24px;
+}
+.grid-container {
+  min-height: auto;
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(30, 1fr);
+  padding: 8px;
+  background: #d7d7d7;
+  border: 1px solid rgb(0, 0, 0);
+  column-gap: 4px;
+  row-gap: 8px;
+  overflow: auto;
+  box-shadow: 2px 0px 4px rgb(210, 210, 210);
+}
+.grid-container button {
+  width: 50px;
+  /* padding: 10px; */
+  aspect-ratio: 1/1;
+  background-color: rgb(0, 0, 0);
+  cursor: pointer;
+  transition: width 1s, background-color 2s, transform 1s;
+}
+
+.grid-container button:hover {
+  transform: rotate(360deg);
+  background-color: white;
+  width: 100px;
+}
+
+.cell button {
+  color: black;
+}

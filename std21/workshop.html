@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<form action="">
+    <div class="heading">
+        <h1>ลงทะเบียนร้านค้า</h1>
+        <p>กรอกข้อมูล</p>
+    </div>
+    <div class="formFrame "></div>
+     </div class="subHeader">
+     <h1>Workshop</h1>
+     <div>
+    <h4>กรอกข้อมูลให้ครบถ้วน</h4>
+    <h4>ข้อมูลเจ้าของร้าน</h4>
+    <div class="inputrapper">
+      <label for="name">ชื่อ-นามสกุล</label>
+        <input type="name" name="name" id="name" placeholder="กรุณากรอกชื่อ" required><br>
+    </div>
+        <div class="inputrapper">
+        <label for="name">ชื่อร้าน</label>
+        <input type="name" name="name" id="name" placeholder="กรุณากรอกชื่อร้าน" required><br>
+       <div>
+         <div class="inputrapper">
+        <label for="number">เบอร์โทรศัพท์</label>
+        <input type="number" name="number" id="number" placeholder="กรุณากรอกเบอร์โทรศัพท์" required><br>
+       <div>
+         <div class="inputrapper">
+        <label for="name">email</label>
+         <input type="email" name="email" id="email" placeholder="example@gmail.com" required><br>
+         <div>
+        <div class="inputrapper">
+         <input type="radio" name="gender" id="male" value="male">
+         <label for="male">ชาย</label><br>
+        <div>
+         <input type="radio" name="gender" id="female" value="female">
+         <label for="female">หญิง</label><br>
+         <div>
+ <label for="type">หมวดหมู่:</label>
+        <select id="type" name="type" required="">
+            <option value="food">อาหาร</option>
+            <option value="Shirt">เสื้อผ้า</option>
+            <option value="Elect">อิเล็กทรอนิกส์</option>
+            <option value="All">ขายได้ทุกอย่าง</option>
+        </select>
+        <p>การใช้ไฟฟ้า(Electricity)</p>
+        <input type="radio" id="use Electricity" name="Electricity" value="use">
+        <label for="use Electricity">ต้องการใช้ไฟฟ้า</label><br>
+        <input type="radio" id="Not use Electricity" name="Electricity" value="not use">
+        <label for="Not use Electricity">ไม่ต้องการใช้ไฟฟ้า</label><br>
+
+        <h4>อุปกรณ์เสริมที่ต้องการให้เช่า</h4>
+        <label for="table">โต๊ะ(จำนวน)</label>
+        <input type="text" id="table" placeholder="ระบุจำนวนโต๊ะที่ต้องการ" name="table"><br>
+        <label for="chair">เก้าอี้(จำนวน)</label>
+        <input type="text" id="chair" placeholder="ระบุจำนวนเก้าอี้ที่ต้องการ" name="chair"><br>
+        <p>ร่ม/เต็นท์</p>
+        <input type="radio" id="use tent" name="Tent" value="use tent">
+        <label for="">ต้องการ</label><br>
+        <input type="radio" id="not use tent" name="Tent" value="not use tent">
+        <label for="not use tent">ไม่ต้องการ</label><br>
+
+        <input type="checkbox" id="bath" name="bath" value="use">
+        <label for="bath">อ่างล้างจาน/ก็อกน้ำ(สำหรับร้านอาอาร)</label><br>
+
+        <h5>ช่องทางโปรโมทร้านค้า</h5>
+        <label for="inbox">Social Media/เว็บไซต์</label>
+        <input type="text" id="inbox" name="inbox"><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+    </form>
+
+</body></html>

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Docume<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workshop 1 - ลงทะเบียนร้านค้า</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="form-wrapper">
+            <div class="form-header">
+                <h1>ลงทะเบียนร้านค้า Workshop 1</h1>
+                <p>กรุณากรอกข้อมูลให้ครบถ้วนเพื่อลงทะเบียนร้านค้าของคุณ</p>
+            </div>
+
+            <form id="workshopForm" method="POST" action="">
+                <!-- ข้อมูลเจ้าของร้าน -->
+                <div class="form-section">
+                    <h2 class="section-title">
+                        <span class="title-icon">👤</span>
+                        ข้อมูลเจ้าของร้าน
+                    </h2>
+
+                    <div class="form-group">
+                        <label for="owner_name">ชื่อ-นามสกุล เจ้าของร้าน <span class="required">*</span></label>
+                        <input type="text" id="owner_name" name="owner_name" placeholder="กรอกชื่อ-นามสกุล" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="shop_name">ชื่อร้าน <span class="required">*</span></label>
+                        <input type="text" id="shop_name" name="shop_name" placeholder="กรอกชื่อร้าน" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">เบอร์โทรศัพท์ <span class="required">*</span></label>
+                            <input type="tel" id="phone" name="phone" placeholder="0XX-XXX-XXXX" pattern="[0-9]{9,10}" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">อีเมล <span class="required">*</span></label>
+                            <input type="email" id="email" name="email" placeholder="example@email.com" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="description">รายละเอียด</label>
+                        <textarea id="description" name="description" rows="4" placeholder="กรอกรายละเอียดเพิ่มเติมเกี่ยวกับร้านค้าของคุณ"></textarea>
+                    </div>
+                </div>
+
+                <!-- ประเภทร้านค้า -->
+                <div class="form-section">
+                    <h2 class="section-title">
+                        <span class="title-icon">🏪</span>
+                        ประเภทร้านค้า
+                    </h2>
+
+                    <div class="form-group">
+                        <label for="category">หมวดหมู่ <span class="required">*</span></label>
+                        <select id="category" name="category" required>
+                            <option value="">-- เลือกหมวดหมู่ --</option>
+                            <option value="food">ร้านอาหาร</option>
+                            <option value="beverage">เครื่องดื่ม</option>
+                            <option value="dessert">ของหวาน</option>
+                            <option value="snack">ของว่าง</option>
+                            <option value="clothing">เสื้อผ้า</option>
+                            <option value="accessories">เครื่องประดับ</option>
+                            <option value="handicraft">งานฝีมือ</option>
+                            <option value="other">อื่นๆ</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>การใช้ไฟฟ้า (Electricity) <span class="required">*</span></label>
+                        <div class="radio-group">
+                            <label class="radio-label">
+                                <input type="radio" name="electricity" value="required" required>
+                                <span class="radio-custom"></span>
+                                <span class="radio-text">ต้องการใช้ไฟฟ้า</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="electricity" value="not_required">
+                                <span class="radio-custom"></span>
+                                <span class="radio-text">ไม่ต้องการใช้ไฟฟ้า</span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- อุปกรณ์เสริม -->
+                <div class="form-section">
+                    <h2 class="section-title">
+                        <span class="title-icon">🛠️</span>
+                        อุปกรณ์เสริมที่ต้องการเช่า
+                    </h2>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="tables">โต๊ะ (จำนวน)</label>
+                            <input type="number" id="tables" name="tables" min="0" value="0" placeholder="0">
+                            <small class="helper-text">ระบุจำนวนโต๊ะที่ต้องการ</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="chairs">เก้าอี้ (จำนวน)</label>
+                            <input type="number" id="chairs" name="chairs" min="0" value="0" placeholder="0">
+                            <small class="helper-text">ระบุจำนวนเก้าอี้ที่ต้องการ</small>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>ร่ม/เต็นท์</label>
+                        <div class="radio-group">
+                            <label class="radio-label">
+                                <input type="radio" name="tent" value="required">
+                                <span class="radio-custom"></span>
+                                <span class="radio-text">ต้องการ</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="tent" value="not_required" checked>
+                                <span class="radio-custom"></span>
+                                <span class="radio-text">ไม่ต้องการ</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="sink" value="1">
+                            <span class="checkbox-custom"></span>
+                            <span class="checkbox-text">อ่างล้างจาน/ก๊อกน้ำ <small>(สำหรับร้านอาหาร)</small></span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Social Media -->
+                <div class="form-section">
+                    <h2 class="section-title">
+                        <span class="title-icon">📱</span>
+                        ช่องทางโปรโมทร้านค้า
+                    </h2>
+
+                    <div class="form-group">
+                        <label for="social_media">Social Media / เว็บไซต์</label>
+                        <input type="text" id="social_media" name="social_media" placeholder="https://facebook.com/yourshop หรือ https://www.yourshop.com">
+                        <small class="helper-text">ใส่ลิงก์ Facebook, Instagram, Line Official หรือเว็บไซต์ร้านค้าของคุณ (เพื่อใช้ในการประชาสัมพันธ์ตลาด)</small>
+                    </div>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="form-actions">
+                    <button type="reset" class="btn btn-secondary">ล้างข้อมูล</button>
+                    <button type="submit" class="btn btn-primary">ลงทะเบียน</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html> 

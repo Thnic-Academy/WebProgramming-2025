@@ -1,0 +1,13 @@
+<?php
+if($_GET["score"]>=80){
+    echo"4";
+}elseif($_GET["score"]>=70){
+    echo"3";
+}elseif($_GET["score"]>=60){
+
+    echo"2";
+}else{
+    echo="ตก";
+}
+?>
+

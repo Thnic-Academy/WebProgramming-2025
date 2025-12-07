@@ -1,0 +1,43 @@
+.container > h1 {
+    text-align: center;
+}
+.button-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.button-container button {
+    all: unset;
+    background: rgba(110, 207, 53, 0.932);
+    border-radius: 13px;
+    padding: 13px 30px;
+    color: #fafafa;
+    cursor: pointer;
+}
+.guideline {
+    margin: 23px 0;
+    padding: 13px;
+    border-radius: 40px;
+    background: rgb(83, 248, 77);
+    text-align: center;
+}
+.guideline .head {
+    color: rgba(3, 58, 2, 0.644);
+   
+    font-size: 30px;
+}
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(30, 1fr);
+    padding: 18px;
+    background: #7cfc40;
+    border: 7px solid rgba(1, 95, 1, 0.329);
+    column-gap: 7px;
+    row-gap: 8px;
+    overflow: auto;
+}
+.grid-container button {
+    width: 100%;
+    aspect-ratio: 1/1;
+    cursor: pointer;
+}

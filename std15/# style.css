@@ -1,0 +1,20 @@
+form {
+    margin: 20px auto;
+    width: 90%;
+    bottom: 1px solid rgb(212, 210, 210);
+    border-radius: 25px;
+    overflow: hidden;
+}
+
+.heading {
+    width: 100%;
+    background-color: cornflowerblue;
+    color: white;
+    text-align: center;
+    padding: 65px 0px;
+}
+
+.formFrame {
+    padding: 35px;
+}
+

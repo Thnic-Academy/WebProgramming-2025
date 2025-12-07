@@ -1,0 +1,48 @@
+form {
+    margin: 20px auto;
+    width: 90%;
+    border: 1px solid #e2e2e2;
+    border-radius: 25px;
+    overflow: hidden;
+}
+
+.heading {
+    width: 100%;
+    background-color: #2595e0;
+    color: white;
+    text-align: center;
+    padding: 65px 0px;
+}
+
+.heading h1 {
+    margin: 0;
+}
+
+.forFrame {
+    padding: 35px;
+}
+
+.subHeader {
+    border-bottom: 2px solid#2595e0;
+}
+
+.subHeader h2 {
+    margin-top: 0;
+}
+
+.inputWrapper {
+    margin-top: 25px;
+}
+
+.inputWrapper label,input {
+    display: block;
+
+}
+
+.inputWrapper input {
+    all: unset;
+    border: 1px solid #e2e2e2;
+    border-radius: 10px;
+    padding: 10px 7px;
+    margin: 10px;
+}

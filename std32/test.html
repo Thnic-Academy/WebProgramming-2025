@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        speechSynthesis.onvoiceschanged = function() {
+            const thVoices = 
+                speechSynthesis.getVoices().filter(s => s.lang === "th-TH");
+            window.playVoice = function(id, voice = 2) {
+                const element = document.getElementById(id)
+                const utterance = new SpeechSynthesisUtterance(element.textContent);
+                utterance.voice = thVoices[voice || 0];
+                speechSynthesis.speak(utterance);
+            }
+        }
+    </script>
+</body>
+</html>

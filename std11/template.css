@@ -1,0 +1,104 @@
+
+/* รีเซ็ตเบื้องต้น */
+* {
+    margin: 0;
+    padding: 5px 10px 7px 10px;
+    box-sizing: border-box;
+    background-color: #f8c072;
+    border-radius: 25px;
+  }
+
+body {
+    font-family: 'Sarabun', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background: #eee4d4;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+/* กล่องหลัก */
+.container {
+    background: #f8c072;
+    width: 100%;
+    max-width: 480px;
+    padding: 40px 35px 45px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    
+}
+
+/* หัวข้อ */
+.container h1 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 25px;
+}
+
+/* แถบตำแหน่ง */
+.position {
+    background: #f29a26;
+    color: #fff;
+    padding: 8px;
+    border-radius: 10px;
+    font-size: 16px;
+    margin-bottom: 30px;
+    font-weight: 600;
+    box-shadow: 0 5px 15px rgba(47, 128, 237, 0.35);
+    text-align: center;
+}
+
+/* ช่องกรอกฟอร์ม */
+.form-warpper {
+    background-color:   #f29a26;
+    margin-bottom: 18px;
+    text-align: left;
+}
+
+.form-warpper label {
+    display: block;
+    font-size: 15px;
+    margin-bottom: 6px;
+    color: #1e293b;
+}
+
+.form-warpper input,
+.form-warpper select {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #d5d9e0;
+    border-radius: 10px;
+    font-size: 15px;
+    background: #f9fafb;
+    transition: 0.2s;
+}
+
+.form-warpper input:focus,
+.form-warpper select:focus {
+    border-color: #2f80ed;
+    background: #ffffff;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(47, 128, 237, 0.15);
+}
+
+/* ปุ่มบันทึก */
+.btn-success {
+    width: 100%;
+    background: #14b86a;
+    padding: 14px 0;
+    border: none;
+    color: #ffffff;
+    font-size: 17px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 15px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.btn-success:hover {
+    background: #12a45f;
+}
